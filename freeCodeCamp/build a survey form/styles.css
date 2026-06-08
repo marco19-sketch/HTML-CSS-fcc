@@ -1,0 +1,65 @@
+body{ 
+background-color: purple;
+ color: white; 
+}
+
+h1, p {
+ text-align: center; 
+ margin: 1em 0;
+}
+
+form {
+  width: 500px;
+  padding: auto;
+  margin: auto;
+  align-self: auto;
+}
+
+label{
+  display: block;
+  padding: 0.5em 0.5em;
+}
+
+.inline {
+  display: inline;
+  width: unset;
+  margin: 0 0.5em 0 0;
+  vertical-align: middle;
+}
+
+#dropdown {
+  display: inline-block;
+}
+
+label[for^="checkbox"] {
+  display: inline;
+  margin-right: 1em;
+}
+
+.checkbox-container {
+  display: flex;
+  justify-content: center;
+}
+
+#submit {
+  display: block;
+  margin: auto;
+}
+
+.textarea-container {
+  display: flex;
+  justify-content: center;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  padding: 0.5em;
+  box-sizing: border-box;
+}
+
+
+
+
+
+

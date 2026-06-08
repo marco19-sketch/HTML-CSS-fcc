@@ -1,0 +1,104 @@
+* {
+    border-style: border-box;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 0;
+}
+
+html {
+    background-color:blue
+}
+
+body {
+    background-color:aqua;
+    max-width: 800px;
+    margin: auto;/* centered the body*/
+}
+
+header {
+    background-color:tomato;
+}
+h1 {
+    background-color:turquoise;
+}
+
+nav {
+    background-color:rgb(122, 236, 236);
+}
+
+nav>ul {
+    background-color:lightcoral;
+    display: flex;/*put <ul> in horizontal line*/
+    justify-content: space-between;/*put <li> in equidistant*/
+}
+
+nav>ul>li {
+    background-color:lightseagreen;        
+}
+
+main {
+    display: flex;
+    flex-grow: 1;/*content will grow to fill the available space*/
+    background-color:violet;
+}
+
+article {
+    flex: 3;
+    background-color:yellowgreen;
+}
+
+article>h2 {
+    background-color:tomato;
+}
+
+article>p {
+    background-color:lightseagreen;
+}
+
+article>p>span {
+    background-color:lightsalmon;
+    color:blue;
+}
+
+article>p>strong {
+    background-color: rgb(175, 110, 35);
+}
+
+article>p>em {
+    background-color:seashell
+}
+
+article>img {
+    background-color:lightslategray;
+}
+
+article>a {
+    background-color:lightcoral;
+    display: block;/*put <a> in block*/
+}
+
+article>a:hover {
+    color:rgb(201, 190, 95);
+}
+
+aside {
+    flex: 1;
+    background-color:thistle;
+}
+
+aside>h3 {
+    background-color:lightcoral;
+}
+
+aside>p {
+    background-color:rgb(107, 167, 187);
+}
+
+footer {
+    background-color:wheat;
+}
+
+footer>p {
+    background-color:lightcoral;
+}

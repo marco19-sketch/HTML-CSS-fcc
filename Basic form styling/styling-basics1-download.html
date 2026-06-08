@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling basics: Task 1</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <form>
+      <h2>Edit your preferences</h2>
+      <ul class="list">
+        <li>
+          <label for="e-mail">Email:</label>
+          <input type="email" id="e-mail" name="e-mail" required>
+        </li>
+        <li>
+          <label for="website">Website:</label>
+          <input type="url" id="website" name="website" required>
+        </li>
+        <li>
+          <label for="phone">Phone number:</label>
+          <input type="tel" id="phone" name="phone" required>
+        </li>
+        <li>
+          <label for="food">Favorite food:</label>
+          <select name="food" id="food">
+            <option>Salad</option>
+            <option>Curry</option>
+            <option>Pizza</option>
+            <option>Fajitas</option>
+          </select>
+        </li>
+        <li>
+          <label for="search">Search:</label>
+          <input type="search" id="search">
+        </li>
+        <li>
+          <button>Update preferences</button>
+        </li>
+      </ul>
+      <div class="term_condition">
+        <input id="checkbox" type="checkbox" name="checkbox"required>
+        <label for="checkbox">I agree to the term</label>
+      </div>
+      <legend>fill the form</legend>
+      
+    </form>
+  </body>
+
+</html>

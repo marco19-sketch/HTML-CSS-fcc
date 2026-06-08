@@ -1,0 +1,16 @@
+
+
+#search {
+  border: 3px solid darkblue;
+  border-radius: 16px;
+}
+
+span {
+  display: inline-block;
+  background: red;
+}
+
+input[type="checkbox"] {
+  width: 100px;
+  height: 100px;
+}

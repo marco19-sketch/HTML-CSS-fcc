@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #27276d;
+  color: #8C8CD4;
+}
+
+h1, h2, h4 {
+  color: #AED9EF;
+}
+
+h4 {
+  margin: 10px;
+}
+
+div {
+  text-align: left;
+  padding: 0 10px 4px;
+}
+
+a:link {
+  color: #2FC14C;
+}
+
+a:visited {
+  color: #DF80E0;
+}
+
+@media screen and (min-width: 400px) {
+  body {
+  display: flex;
+}
+
+#main-doc {
+  flex: 5;
+  padding: 10px;
+}
+
+nav {
+  flex: 1.5;
+  position: sticky;
+  overflow: auto;
+  top: 0;
+  align-self: flex-start;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+
+}
+}
+
+@media screen and (min-width: 600px) {
+  nav {
+    flex: 1.5;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  nav {
+    flex: 0.9;
+  }
+}

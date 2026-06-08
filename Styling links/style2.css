@@ -1,0 +1,50 @@
+html {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(10, 10, 10);
+    max-width:500px;
+    height: 100vh;
+    border: 1px solid black;
+    margin: 0 auto;
+    padding: 10px;
+
+}
+
+a {
+  outline: transparent;
+}
+
+a:link {
+    color:aqua;
+
+}
+
+a:visited {
+    color:blue;
+}
+
+a:focus {
+    background-color: yellow;
+    text-decoration: overline;
+
+}
+
+a:hover {
+    background-color: green;
+
+}
+
+a:active {
+    background-color: red;
+    color: white;
+
+}
+  

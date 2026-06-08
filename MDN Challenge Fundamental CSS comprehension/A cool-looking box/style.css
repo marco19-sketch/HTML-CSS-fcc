@@ -1,0 +1,31 @@
+html {
+  font-family: sans-serif;
+}
+
+/* Your CSS below here */
+
+body {
+  display: flex;
+  justify-content: center;
+}
+
+div {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.125rem;/*rem=desired font size px/ root font size px */
+  background-color: rgb(105, 165, 110);
+  color:azure;
+  text-shadow: 1px 1px 0 black;
+  border-radius: 8px;
+  border: 1px solid rgb(31, 131, 39);
+  /*gradient color from top left to bottom right; starts completely transparent, 
+  transitions at 30% length to 0.2 opacity. */
+  background-image: linear-gradient(to bottom right,rgb(105, 165, 110,0),
+   rgb(0,0,0,0.2) 30% );
+  box-shadow: 4px 4px 4px rgba(0,0,0,0.6), 
+  inset 4px 4px 4px rgba(255, 255, 255, 0.6), inset -4px -4px 4px rgba(0, 0, 0, 0.6);
+}
+

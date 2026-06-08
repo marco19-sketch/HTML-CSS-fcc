@@ -1,0 +1,24 @@
+p {
+    text-align: center;
+    font-size: 1.2rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style:italic;
+    /*the forth value is the alpha value of the color (8e)*/
+    text-shadow: 2px 2px 1px #4daf2f8e;
+    line-height: 1.5rem;
+}
+
+p::first-letter {
+    font-size: 2rem;
+    color: rebeccapurple;
+    
+}
+
+p::first-line {
+    font: bold 1.5rem verdana;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-shadow: 4px 4px 4px #aaa;
+    letter-spacing: 0.1rem;
+    word-spacing: 0.2rem;
+}
